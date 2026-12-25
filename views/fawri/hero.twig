@@ -1,0 +1,29 @@
+{# Fawri original homepage hero. Native products follow below. #}
+<section class="fw-hero" aria-labelledby="fw-hero-title">
+  <div class="fw-hero-content">
+    <p class="fw-eyebrow">{{ lang == 'ar' ? 'متجر فوري للمنتجات الرقمية' : 'FAWRI DIGITAL STORE' }}</p>
+    <h1 id="fw-hero-title">{{ lang == 'ar' ? 'عالم الترفيه' : 'Your next' }}<br><span>{{ lang == 'ar' ? 'أقرب إليك.' : 'movie night.' }}</span></h1>
+    <p class="fw-intro">{{ lang == 'ar' ? 'اكتشف الاشتراكات الرقمية المتاحة واختر الباقة المناسبة لك، مع دليل يساعدك على تفعيل اشتراكك.' : 'Explore available digital subscriptions and find the right plan, with a helpful activation guide.' }}</p>
+    <div class="fw-actions">
+      <a class="fw-btn fw-gold-btn" href="/products">{{ lang == 'ar' ? 'تصفح الاشتراكات' : 'Shop subscriptions' }} <span aria-hidden="true">{{ lang == 'ar' ? '←' : '→' }}</span></a>
+      <a class="fw-btn fw-outline" href="/view/activation">{{ lang == 'ar' ? 'دليل التفعيل' : 'Activation guide' }}</a>
+    </div>
+  </div>
+  <div class="fw-hero-art" role="img" aria-label="{{ lang == 'ar' ? 'أجواء سينمائية' : 'Cinema atmosphere' }}">
+    <div class="fw-art-screen"><span class="fw-art-play" aria-hidden="true">▶</span></div>
+    <div class="fw-art-base"></div><div class="fw-art-glow"></div>
+  </div>
+</section>
+<div class="fw-trust-strip" aria-label="{{ lang == 'ar' ? 'خدمات المتجر' : 'Store services' }}">
+  <div><i class="icon-box" aria-hidden="true"></i><span><b>{{ lang == 'ar' ? 'منتجات رقمية' : 'Digital products' }}</b><small>{{ lang == 'ar' ? 'باقات متنوعة' : 'Explore plans' }}</small></span></div>
+  <div><i class="icon-shopping-bag" aria-hidden="true"></i><span><b>{{ lang == 'ar' ? 'شراء مباشر' : 'Direct checkout' }}</b><small>{{ lang == 'ar' ? 'من خلال المتجر' : 'Through the store' }}</small></span></div>
+  <div><i class="icon-whatsapp2" aria-hidden="true"></i><span><b>{{ lang == 'ar' ? 'دعم فني' : 'Support' }}</b><small>{{ lang == 'ar' ? 'نسعد بمساعدتك' : 'Here to help' }}</small></span></div>
+</div>
+<section class="fw-discover" aria-labelledby="fw-discover-title">
+  <div class="fw-section-head"><div><h2 id="fw-discover-title">{{ lang == 'ar' ? 'اختر تجربتك' : 'Find your experience' }}</h2><p>{{ lang == 'ar' ? 'خيارات مباشرة للتصفح والمساعدة' : 'Quick paths to subscriptions and help' }}</p></div></div>
+  <div class="fw-tile-grid">
+    <a class="fw-tile fw-tile-violet" href="/products"><span class="fw-tile-icon" aria-hidden="true">▶</span><div><h3>{{ lang == 'ar' ? 'الاشتراكات' : 'Subscriptions' }}</h3><p>{{ lang == 'ar' ? 'اكتشف الباقات المتاحة' : 'Browse available plans' }}</p></div><span class="fw-tile-arrow" aria-hidden="true">{{ lang == 'ar' ? '↖' : '↗' }}</span></a>
+    <a class="fw-tile fw-tile-gold" href="/view/activation"><span class="fw-tile-icon" aria-hidden="true">✓</span><div><h3>{{ lang == 'ar' ? 'تفعيل الاشتراك' : 'Get activated' }}</h3><p>{{ lang == 'ar' ? 'دليل الأجهزة خطوة بخطوة' : 'Step-by-step device guide' }}</p></div><span class="fw-tile-arrow" aria-hidden="true">{{ lang == 'ar' ? '↖' : '↗' }}</span></a>
+    <a class="fw-tile fw-tile-blue" href="https://wa.me/966561105600"><span class="fw-tile-icon icon-whatsapp2" aria-hidden="true"></span><div><h3>{{ lang == 'ar' ? 'تحتاج مساعدة؟' : 'Need help?' }}</h3><p>{{ lang == 'ar' ? 'تواصل مع فريق فوري' : 'Contact Fawri support' }}</p></div><span class="fw-tile-arrow" aria-hidden="true">{{ lang == 'ar' ? '↖' : '↗' }}</span></a>
+  </div>
+</section>

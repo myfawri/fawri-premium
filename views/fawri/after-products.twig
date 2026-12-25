@@ -1,0 +1,33 @@
+<section class="fw-instructions" aria-labelledby="fw-steps-title">
+  <div class="fw-section-head"><div><h2 id="fw-steps-title">{{ lang == 'ar' ? 'من الاختيار إلى التفعيل' : 'From browsing to activation' }}</h2><p>{{ lang == 'ar' ? 'رحلة شراء بسيطة في أربع خطوات' : 'Four simple steps' }}</p></div></div>
+  <ol class="fw-steps">
+    <li><span>01</span><h3>{{ lang == 'ar' ? 'اختر اشتراكك' : 'Choose a plan' }}</h3><p>{{ lang == 'ar' ? 'تصفح المنتجات وتأكد من تفاصيل الباقة.' : 'Browse and read the plan details.' }}</p></li>
+    <li><span>02</span><h3>{{ lang == 'ar' ? 'أضف للسلة' : 'Add to cart' }}</h3><p>{{ lang == 'ar' ? 'أضف المنتج المتوفر إلى سلتك.' : 'Add an available product to your cart.' }}</p></li>
+    <li><span>03</span><h3>{{ lang == 'ar' ? 'أكمل الدفع' : 'Check out' }}</h3><p>{{ lang == 'ar' ? 'اتبع خطوات الدفع داخل المتجر.' : 'Follow the store checkout steps.' }}</p></li>
+    <li><span>04</span><h3>{{ lang == 'ar' ? 'فعّل اشتراكك' : 'Activate' }}</h3><p>{{ lang == 'ar' ? 'اتبع تعليمات طلبك ودليل التفعيل.' : 'Follow your order instructions and the activation guide.' }}</p></li>
+  </ol>
+</section>
+<section class="fw-support-board">
+  <div><span class="fw-eyebrow">{{ lang == 'ar' ? 'الدعم الفني' : 'SUPPORT' }}</span><h2>{{ lang == 'ar' ? 'جاهز للاستمتاع؟' : 'Ready to watch?' }}</h2><p>{{ lang == 'ar' ? 'سواء تستخدم جوالاً أو شاشة ذكية أو كمبيوتر، دليل التفعيل يوضح لك الخطوات المناسبة.' : 'Phone, smart TV or computer: our guide helps you get started.' }}</p><div class="fw-actions"><a class="fw-btn fw-gold-btn" href="/view/activation">{{ lang == 'ar' ? 'افتح دليل التفعيل' : 'Open activation guide' }}</a><a class="fw-btn fw-outline" href="https://wa.me/966561105600">{{ lang == 'ar' ? 'واتساب الدعم' : 'WhatsApp support' }}</a></div></div>
+  <div class="fw-devices" aria-hidden="true"><span>TV</span><span>PC</span><span>▯</span></div>
+</section>
+<section class="fw-faq" id="fw-faq" aria-labelledby="fw-faq-title">
+  <div class="fw-section-head"><div><h2 id="fw-faq-title">{{ lang == 'ar' ? 'الأسئلة الشائعة' : 'Frequently asked questions' }}</h2><p>{{ lang == 'ar' ? 'إجابات سريعة قبل الشراء' : 'Quick answers before buying' }}</p></div></div>
+  <div class="fw-faq-list">
+  {% if lang == 'ar' %}
+    <details><summary>كيف أختار الباقة المناسبة؟</summary><p>افتح صفحة المنتج واقرأ مدته ووصفه وشروطه قبل إضافته إلى السلة.</p></details>
+    <details><summary>كيف أستلم اشتراكي؟</summary><p>راجع تفاصيل طلبك وتعليمات الاستلام الخاصة بالمنتج، وتواصل معنا إن احتجت مساعدة.</p></details>
+    <details><summary>كيف يمكنني تفعيل الاشتراك؟</summary><p>اختر جهازك في <a href="/view/activation">دليل التفعيل</a> واتبع الخطوات الموضحة باستخدام البيانات التي استلمتها.</p></details>
+    <details><summary>ما طرق الدفع المتاحة؟</summary><p>تظهر خيارات الدفع المتاحة في صفحة إتمام الطلب بحسب إعدادات المتجر.</p></details>
+    <details><summary>هل يمكنني رؤية تقييمات المنتجات؟</summary><p>تجد التقييمات المنشورة في صفحات المنتجات إذا كانت متوفرة.</p></details>
+    <details><summary>كيف أتواصل مع الدعم؟</summary><p>راسلنا عبر <a href="https://wa.me/966561105600">واتساب متجر فوري</a>.</p></details>
+  {% else %}
+    <details><summary>How do I choose a plan?</summary><p>Read the product description, duration and terms before adding it to your cart.</p></details>
+    <details><summary>How do I get my subscription?</summary><p>Follow the instructions in your order and contact support if needed.</p></details>
+    <details><summary>How do I activate my subscription?</summary><p>Visit our <a href="/view/activation">activation guide</a> and select your device.</p></details>
+    <details><summary>Which payment methods are available?</summary><p>The available payment methods appear at checkout.</p></details>
+    <details><summary>Can I see product reviews?</summary><p>Published reviews appear on product pages when available.</p></details>
+    <details><summary>How can I contact support?</summary><p>Message us on <a href="https://wa.me/966561105600">WhatsApp</a>.</p></details>
+  {% endif %}
+  </div>
+</section>

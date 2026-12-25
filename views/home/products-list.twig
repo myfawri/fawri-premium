@@ -1,0 +1,11 @@
+{# Fawri: native dynamic product list #}
+{% if type == 'slider' %}
+    {% include 'home/products-slider.twig' %}
+{% else %}
+<div id="block{{ id }}" class="fw-products-block">
+    {% if title %}<div class="fw-product-group-title"><h3>{{ title }}</h3>{% if description %}<p>{{ description }}</p>{% endif %}</div>{% endif %}
+    <div id="{{ id }}" class="mb-20"><div class="product-grid-4">
+        {% for product in products %}{% include 'products/list/card.twig' with {'product': product} %}{% endfor %}
+    </div></div>
+</div>
+{% endif %}

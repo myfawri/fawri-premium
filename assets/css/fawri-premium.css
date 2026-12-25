@@ -1,0 +1,135 @@
+/* Fawri Premium — original storefront design, based on the official Twsaa Twig sample. */
+:root{--brand:#7946c5;--brand-light:#e5dcef;--fw-purple:#7946c5;--fw-gold:#ffd17e;--fw-ink:#241937;--fw-border:#e7deef;--fw-night:#151021;--fw-panel:#21192f;--fw-text:#f8f5ff;--fw-muted:#bdb0cc}
+.fawri-premium{background:#f8f5fc;color:var(--fw-ink)}
+.fawri-premium :is(a,button,summary,input,select):focus-visible{outline:3px solid #aa75ef!important;outline-offset:4px}
+.fawri-premium .header-container{max-width:1360px;margin:auto;padding:0 clamp(14px,3vw,36px)}
+.fawri-premium .header>header{background:#1d142d!important;color:#fff;border-bottom:1px solid #49345c;padding-top:6px}
+.fawri-premium .header-row-one{padding:8px 0;gap:8px}
+.fawri-premium .header-container .logo{height:70px!important;max-width:140px;object-fit:contain;border-radius:13px}
+.fawri-premium .top-links-icon{background:#30233f;border:1px solid #564366;color:#f5eaff!important;width:42px;height:42px}
+.fawri-premium .top-links-icon:hover{background:#503467}
+.fawri-premium .count-wrapper{background:#f8c875!important;color:#251737!important}
+.fawri-premium .fw-quicknav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,30px);padding:8px 0 14px;flex-wrap:wrap}
+.fawri-premium .fw-quicknav a{color:#e9e1f2!important;font-weight:700;text-decoration:none;font-size:14px}
+.fawri-premium .fw-quicknav a:hover{color:#ffd17e!important}
+.fw-theme-toggle{border:1px solid #664e7e;border-radius:10px;color:#ffd17e;background:#30233f;font-size:20px;min-width:42px;min-height:40px;cursor:pointer}
+.fw-theme-toggle[hidden]{display:none}
+.fawri-premium .category-navbar>li>a{color:#e9e1f2}
+.fawri-premium .category-navbar>li>a:hover{color:#ffd17e}
+.fawri-premium .nav .cat-sub a,.fawri-premium .dropdown-list a{color:#251737!important}
+.fawri-premium .main-container-wrapper{border-top:0;background:#f8f5fc;min-width:0}
+.fawri-premium .content-container{margin:0!important;padding:0}
+.fawri-premium .fw-home{--home-bg:#151021;--home-card:#21192f;--home-text:#f8f5ff;--home-muted:#bdb0cc;--home-line:#41334e;--home-accent:#ffd17e;background:var(--home-bg);color:var(--home-text);padding:clamp(14px,3vw,40px) 0 52px}
+.fawri-premium .fw-home[data-fw-theme=light]{--home-bg:#f8f5fc;--home-card:#fff;--home-text:#251737;--home-muted:#63576d;--home-line:#e4daee;--home-accent:#6536a4}
+.fw-home-inner,.fw-native-blocks{max-width:1312px;width:100%;padding:0 clamp(12px,3vw,34px);margin:0 auto;box-sizing:border-box}
+.fw-home-inner *, .fw-hero *, .fw-faq *{box-sizing:border-box}
+.fw-hero{position:relative;display:grid;grid-template-columns:1.07fr .93fr;align-items:center;min-height:370px;padding:clamp(28px,5vw,74px);gap:32px;border:1px solid #674484;border-radius:28px;isolation:isolate;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 18% 75%,#6e3697 0,transparent 44%),linear-gradient(118deg,#281839,#160e26 75%)}
+.fw-hero-content{z-index:2;min-width:0}
+.fw-eyebrow{font-size:14px;font-weight:700;letter-spacing:1px;color:#ffd17e;margin:0 0 16px;display:block}
+.fw-hero h1{font-size:clamp(40px,5.5vw,76px);font-weight:800;line-height:1.2;letter-spacing:-1px;color:#fff!important;margin:0 0 20px}
+.fw-hero h1 span{color:#ffd17e}
+.fw-hero .fw-intro{max-width:510px;font-size:clamp(14px,1.5vw,18px);color:#ded0eb;line-height:1.9;margin:0 0 25px}
+.fw-actions{display:flex;flex-wrap:wrap;gap:10px}
+.fw-btn{display:inline-flex;min-height:48px;align-items:center;justify-content:center;gap:10px;line-height:1.4;padding:12px 22px;border-radius:12px;text-decoration:none!important;font-size:15px;font-weight:800;transition:background .15s}
+.fw-gold-btn{background:#ffd17e;color:#221331!important;border:1px solid #ffd17e}
+.fw-gold-btn:hover{background:#ffe3b3}
+.fw-outline{border:1px solid #ac8cc6;color:#fff!important;background:#ffffff08}
+.fw-outline:hover{background:#ffffff16}
+.fw-hero-art{position:relative;min-height:245px;display:grid;place-items:center;isolation:isolate}
+.fw-art-screen{width:100%;max-width:480px;aspect-ratio:16/10;position:relative;border:8px solid #41324e;border-bottom-width:15px;border-radius:18px;background:radial-gradient(ellipse at 26% 25%,#ffca7b55 0,transparent 25%),conic-gradient(from 220deg at 54% 48%,#281139,#8751ca,#1e0d40,#d4a35a,#281139);box-shadow:0 10px 65px #8b4edf50,0 28px 50px #0007;transform:perspective(850px) rotateY(8deg);display:grid;place-items:center;z-index:1}
+.fw-art-play{width:70px;height:70px;background:#140c2588;border:1px solid #e6cbf97a;display:grid;place-items:center;font-size:25px;color:#ffd17e;border-radius:50%;padding-left:4px}
+.fw-art-base{position:absolute;bottom:0;width:45%;height:28px;background:linear-gradient(#594165,#2b2137);clip-path:polygon(40% 0,60% 0,75% 88%,100% 90%,100% 100%,0 100%,0 90%,25% 88%);z-index:0}
+.fw-art-glow{position:absolute;bottom:0;width:100%;height:22px;background:#c585ff55;filter:blur(24px)}
+.fw-trust-strip{margin:18px 0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fw-trust-strip>div{background:var(--home-card);border:1px solid var(--home-line);border-radius:16px;padding:16px;display:flex;align-items:center;gap:12px}
+.fw-trust-strip i{flex:0 0 42px;height:42px;display:grid;place-items:center;border-radius:13px;background:#793bc12a;color:var(--home-accent);font-size:22px}
+.fw-trust-strip b{color:var(--home-text);font-size:15px;display:block}
+.fw-trust-strip small{color:var(--home-muted);font-size:12px;display:block}
+.fw-section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 20px}
+.fw-section-head h2{font-size:clamp(23px,3vw,35px);font-weight:800;color:var(--home-text)!important;margin:0 0 6px;line-height:1.4}
+.fw-section-head p{margin:0;color:var(--home-muted);font-size:14px}
+.fw-section-head>a{font-size:14px;color:var(--home-accent)!important;font-weight:700;text-decoration:none;white-space:nowrap}
+.fw-tile-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fw-tile{min-height:210px;border-radius:22px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none!important;position:relative;overflow:hidden;isolation:isolate;border:1px solid #ffffff18;transition:transform .18s}
+.fw-tile:before{content:"";position:absolute;inset:0;opacity:.32;background:radial-gradient(ellipse at 0 0,#fff,transparent 42%);z-index:-1}
+.fw-tile:hover{transform:translateY(-4px)}
+.fw-tile-violet{background:linear-gradient(130deg,#7140b7,#352153)}
+.fw-tile-gold{background:linear-gradient(130deg,#73502e,#35263b)}
+.fw-tile-blue{background:linear-gradient(130deg,#3d547b,#23253d)}
+.fw-tile-icon{display:grid;place-items:center;width:52px;height:52px;font-size:23px;font-weight:700;color:#fff;border:1px solid #ffffff4f;background:#ffffff15;border-radius:16px}
+.fw-tile h3{font-weight:800!important;font-size:20px!important;color:#fff!important;margin:0 0 4px}
+.fw-tile p{color:#eee5f7;font-size:13px;margin:0}
+.fw-tile-arrow{position:absolute;inset-inline-end:22px;top:22px;font-size:20px;color:#fff}
+.fw-catalog-head{margin-top:50px}
+.fw-native-blocks .container{width:100%;max-width:none;padding-left:0;padding-right:0}
+.fw-native-blocks .load-products{margin-top:16px!important}
+.fw-native-blocks .s-block{margin-block:24px}
+.fw-native-blocks .s-block img:not(.product-image img){border-radius:14px}
+.fw-product-group-title h3{font-size:18px!important;color:var(--home-text)!important;margin:0 0 12px}
+.fw-product-group-title p{color:var(--home-muted)}
+.fawri-premium .product-grid-4{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:16px!important}
+.fawri-premium .product-box{min-width:0!important;padding:0!important;overflow:visible;background:transparent;position:relative;display:flex;flex-direction:column}
+.fawri-premium .product-card{width:100%;height:100%;display:flex!important;flex-direction:column;min-width:0;align-items:stretch!important;background:#fff;border:1px solid #e8dff0;border-radius:18px;overflow:hidden;box-shadow:0 10px 24px #351c4a0c;text-align:start}
+.fawri-premium .fw-home .product-card{background:var(--home-card);border-color:var(--home-line);box-shadow:none}
+.fawri-premium .product-card .product-a{display:block;width:100%;padding:8px 8px 0;min-width:0}
+.fawri-premium .product-card .product-image{aspect-ratio:1!important;height:auto!important;width:100%;margin:0!important;border:0!important;border-radius:12px;position:relative;overflow:hidden;background:#21172e}
+.fawri-premium .product-card .product-image img{aspect-ratio:1;min-height:0!important;max-height:none!important;height:auto!important;width:100%;object-fit:contain;display:block;filter:none!important}
+.fawri-premium .product-card .product-information{padding:11px 6px 5px!important;width:100%}
+.fawri-premium .product-card .product-name{line-height:1.5;min-height:2.8em;margin:0;font-weight:800;color:#29193e;font-size:15px;overflow-wrap:anywhere}
+.fawri-premium .fw-home .product-card .product-name{color:var(--home-text)}
+.fawri-premium .product-card .product-bottom-row{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:end!important;gap:9px;margin:auto 0 0;padding:4px 12px 12px;width:100%;box-sizing:border-box;position:static}
+.fawri-premium .product-card .product-bottom-row .price{font-size:21px!important;font-weight:800;color:#6b36b0}
+.fawri-premium .fw-home .product-card .product-bottom-row .price{color:var(--home-accent)}
+.fawri-premium .product-card .cart-wish-wrap{display:flex;align-items:stretch;gap:6px;width:100%;flex-direction:row!important;position:static}
+.fawri-premium .product-card .cart-wish-wrap form:has(.fw-cart-action){flex:1;min-width:0}
+.fawri-premium .product-card .fw-cart-action{display:flex!important;align-items:center;justify-content:center;gap:7px;min-height:45px;width:100%!important;max-width:none!important;background:#7946c5!important;color:white!important;font-weight:700;border-radius:11px!important;white-space:normal;text-align:center;padding:8px 5px!important;font-size:13px}
+.fawri-premium .fw-home .product-card .fw-cart-action{background:var(--home-accent)!important;color:var(--home-bg)!important}
+.fawri-premium .fw-home[data-fw-theme=light] .product-card .fw-cart-action{color:white!important}
+.fawri-premium .fw-cart-action:disabled{opacity:.45!important;cursor:not-allowed;pointer-events:none}
+.fawri-premium .product-card .cart-wish-wrap form:not(:has(.fw-cart-action)) button{min-height:45px;min-width:40px;border:1px solid #8c74aa!important;color:#8e6db8!important;border-radius:11px;background:transparent!important}
+.fawri-premium .product-card .card-promo{background:#1f1332e8!important;color:#ffda99!important;border-radius:999px;font-size:11px;font-weight:700;box-shadow:0 3px 12px #0003}
+.fawri-premium .product-card .not-available{display:block;color:#ab5d6e;background:#f9e8eb;padding:10px 6px;border-radius:10px;font-size:12px}
+.fawri-premium .owl-carousel .product-box{width:clamp(175px,23vw,275px)!important}
+.fawri-premium .category-block{max-width:1240px;margin:auto;padding:28px 18px 40px}
+.fawri-premium .product-detail .layouter,.fawri-premium .cart-content{max-width:1280px;margin:24px auto;padding:clamp(12px,2vw,24px);border:1px solid #e8dff0;border-radius:20px;background:white}
+.fawri-premium .product-detail .product-title{color:#251737!important;font-weight:800!important}
+.fawri-premium .product-detail .product-price{color:#7946c5!important}
+.fawri-premium .product-detail .add-to-buttons .btn{border-radius:12px!important;min-height:46px;background:#7946c5!important;color:white!important}
+.fawri-premium .product-detail .add-to-buttons .btn-buy-now{background:#ffd17e!important;border:1px solid #ffd17e!important;color:#251737!important}
+.fawri-premium .product-detail .add-to-buttons .btn:disabled{opacity:.55}
+.fw-instructions{margin-top:54px}
+.fw-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fw-steps li{background:var(--home-card);border:1px solid var(--home-line);border-radius:18px;padding:20px;min-width:0}
+.fw-steps li>span{font-size:27px;font-weight:800;color:var(--home-accent)}
+.fw-steps h3{color:var(--home-text)!important;font-size:17px!important;font-weight:800!important;margin:10px 0}
+.fw-steps p{color:var(--home-muted);font-size:13px;line-height:1.8;margin:0}
+.fw-support-board{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:center;padding:clamp(22px,4vw,48px);margin:44px 0;border-radius:24px;background:radial-gradient(ellipse at 8% 85%,#8f4cc062,transparent 50%),linear-gradient(125deg,#3b245a,#241635);color:white;overflow:hidden}
+.fw-support-board h2{color:white!important;font-size:clamp(26px,3.5vw,40px);font-weight:800;line-height:1.4;margin:8px 0}
+.fw-support-board p{font-size:15px;line-height:1.9;color:#e5d5ef;margin:0 0 20px}
+.fw-devices{display:flex;align-items:center;justify-content:center;gap:7px;color:#ffd17e;min-height:145px}
+.fw-devices span{border:2px solid #bd97e2;border-radius:12px;background:#1c1228;display:grid;place-items:center;font-size:26px;font-weight:800;box-shadow:0 5px 30px #16082655}
+.fw-devices span:nth-child(1){width:52%;height:105px}.fw-devices span:nth-child(2){width:30%;height:75px}.fw-devices span:nth-child(3){width:15%;height:55px}
+.fw-faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.fw-faq-list details{border:1px solid var(--home-line);background:var(--home-card);border-radius:14px;padding:14px 17px;color:var(--home-text)}
+.fw-faq-list summary{cursor:pointer;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;min-height:29px;line-height:1.5;font-size:14px}
+.fw-faq-list summary::-webkit-details-marker{display:none}
+.fw-faq-list summary:after{content:'+';font-size:23px;color:var(--home-accent)}
+.fw-faq-list details[open] summary:after{content:'−'}
+.fw-faq-list details p{font-size:14px;line-height:1.9;color:var(--home-muted);padding:12px 0 0;margin:0}
+.fw-faq-list a{color:var(--home-accent);text-decoration:underline}
+.fawri-premium footer.footer,.fawri-premium .footer-main,.fawri-premium .footer{background:#1d142d!important;color:#eee2fa!important;border:0!important}
+.fawri-premium .footer-main :is(h2,h3,p,a,.copyright,.footer-title){color:#eee2fa!important}
+.fawri-premium .footer-main a:hover{color:#ffd17e!important}
+.fw-footer-brand{display:flex;align-items:center;gap:16px;padding:25px 14px;border-bottom:1px solid #ffffff20;margin-bottom:22px}
+.fw-footer-logo img{width:64px;height:64px;object-fit:contain;border-radius:12px}
+.fw-footer-brand h2{font-size:20px;font-weight:800;margin:0 0 5px}
+.fw-footer-brand p{font-size:13px;margin:0}
+.fw-footer-navigation{display:flex;gap:15px;margin-inline-start:auto;flex-wrap:wrap;font-size:13px}
+@media(max-width:900px){.fawri-premium .product-grid-4{grid-template-columns:repeat(3,minmax(0,1fr))!important}.fw-hero{min-height:320px;gap:14px}.fw-hero-art{min-height:190px}.fw-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.fawri-premium .header-container .logo{height:54px!important}.fawri-premium .primary-menu{background:#fff!important}.fawri-premium .primary-menu .category-navbar>li>a{color:#251737!important}.fawri-premium .top-links-icon{width:38px;height:38px}.fawri-premium .fw-quicknav{gap:12px;padding-bottom:10px}.fawri-premium .fw-quicknav a{font-size:12px}.fw-theme-toggle{min-width:36px;min-height:36px}.fw-hero{grid-template-columns:1fr;padding:25px 20px;min-height:0;border-radius:20px}.fw-hero h1{font-size:42px;line-height:1.15;margin:0 0 12px}.fw-hero .fw-intro{font-size:14px;margin-bottom:18px}.fw-hero-art{min-height:0;max-width:280px;margin:2px auto 12px;width:100%;padding-bottom:14px}.fw-art-screen{border-width:6px;transform:none}.fw-art-play{width:45px;height:45px;font-size:16px}.fw-art-base{height:14px}.fw-actions{gap:7px}.fw-btn{padding:12px 11px;font-size:13px;flex:1 1 130px;min-height:44px}.fw-trust-strip{grid-template-columns:1fr;margin-bottom:30px;gap:7px}.fw-trust-strip>div{padding:10px 12px}.fw-trust-strip i{flex-basis:36px;height:36px;font-size:19px}.fw-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.fw-tile-grid .fw-tile:first-child{grid-column:1/-1}.fw-tile{min-height:140px;border-radius:16px;padding:14px}.fw-tile-icon{width:39px;height:39px;font-size:17px}.fw-tile h3{font-size:16px!important}.fw-tile p{font-size:11px}.fw-tile-arrow{inset-inline-end:14px;top:14px}.fw-section-head{align-items:start}.fw-section-head>a{font-size:12px;white-space:normal}.fw-catalog-head{margin-top:35px}.fawri-premium .product-grid-4{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.fawri-premium .product-card{border-radius:13px}.fawri-premium .product-card .product-a{padding:5px 5px 0}.fawri-premium .product-card .product-name{font-size:13px;line-height:1.5}.fawri-premium .product-card .product-bottom-row{padding:4px 7px 8px;gap:6px}.fawri-premium .product-card .product-bottom-row .price{font-size:17px!important}.fawri-premium .product-card .fw-cart-action{font-size:11px;min-height:43px;gap:3px}.fawri-premium .product-card .cart-wish-wrap form:not(:has(.fw-cart-action)) button{min-width:30px;padding:3px;font-size:12px}.fw-steps li{padding:14px}.fw-steps h3{font-size:15px!important}.fw-instructions{margin-top:34px}.fw-support-board{grid-template-columns:1fr;padding:20px;border-radius:18px;margin:30px 0}.fw-devices{min-height:108px}.fw-devices span:nth-child(1){height:85px}.fw-faq-list{grid-template-columns:1fr}.fw-footer-brand{flex-wrap:wrap}.fw-footer-navigation{width:100%;margin:0}.fawri-premium .product-detail .layouter,.fawri-premium .cart-content{margin:12px 8px;padding:10px}.fawri-premium .category-block{padding:16px 10px}}
+@media(prefers-reduced-motion:reduce){.fw-tile,.fw-btn{transition:none!important}.fw-tile:hover{transform:none}}
+/* Original photographic art. Text is live and remains readable, not baked into the image. */
+.fw-hero{background:linear-gradient(to left,#150c24d9 0%,#170c28b8 36%,#170c2820 70%),url('../images/fawri-cinema.png') center/cover no-repeat;min-height:420px}
+html[dir=ltr] .fw-hero{background:linear-gradient(to right,#150c24ef 0%,#170c28b8 44%,#170c2820 80%),url('../images/fawri-cinema.png') center/cover no-repeat}
+.fw-hero-art>*{display:none}
+@media(max-width:767px){.fw-hero,html[dir=ltr] .fw-hero{background:linear-gradient(140deg,#35204a,#180f2b);min-height:0}.fw-hero-art{max-width:none;aspect-ratio:16/8;border-radius:14px;margin:4px 0 0;background:url('../images/fawri-cinema.png') left center/cover no-repeat;padding:0}}

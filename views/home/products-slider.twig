@@ -1,0 +1,6 @@
+<div id="block{{ id }}" data-block-id="{{ id }}" class="fw-products-block">
+  {% if title %}<div class="fw-product-group-title"><h3>{{ title }}</h3>{% if description %}<p>{{ description }}</p>{% endif %}</div>{% endif %}
+  <div id="slider{{ id }}" class="home-grid mb-20 owl-carousel owl-theme">
+    {% for product in products %}{% include 'products/list/card.twig' with {'product': product} %}{% endfor %}
+  </div>
+</div>
