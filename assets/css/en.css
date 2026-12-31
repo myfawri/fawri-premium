@@ -2,17 +2,17 @@
 
 @font-face {
     font-family: STCregularfont;
-    src: url(../fonts/STC-Regular.ttf);
+    src: url(../fonts/STC-Regular.woff2);
 }
 
 @font-face {
     font-family: STClightfont;
-    src: url(../fonts/STC-Light.otf);
+    src: url(../fonts/STC-Light.woff2);
 }
 
 @font-face {
     font-family: STCboldfont;
-    src: url(../fonts/STC-Bold.ttf);
+    src: url(../fonts/STC-Bold.woff2);
 }
 
 #app {

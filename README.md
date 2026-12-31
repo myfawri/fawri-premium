@@ -26,7 +26,7 @@
 ## الملفات الجديدة والمعدلة
 - assets/css/fawri-premium.css
 - assets/js/fawri-premium.js
-- assets/images/fawri-cinema.png
+- assets/images/fawri-cinema.webp
 - views/fawri/hero.twig و views/fawri/after-products.twig
 - views/layout/main.twig, header.twig, footer.twig
 - views/home/index.twig, products-list.twig, products-slider.twig
@@ -43,3 +43,8 @@ composer install
 php -S localhost:8000 index.php
 ```
 هذه المحاكاة تستخدم البيانات التجريبية في المصدر وليست اتصالاً بحسابك في توسع. ميزات المنصة الفعلية تحتاج اختبار المعاينة داخل توسع.
+
+## النسخة الخفيفة (أقل من 1 MB ZIP)
+- الصورة الأصلية مضغوطة بصيغة WebP، والخطوط الأصلية محولة إلى WOFF2.
+- حُذفت ملفات المكتبات غير المشار إليها مباشرة في واجهة القالب؛ Font Awesome 6.4.2 يُحمّل من CDN بدلاً من نسخة محلية.
+- يرجى اختبار جميع وظائف المتجر في معاينة توسع قبل النشر؛ لا يُعد هذا تأكيداً لاعتماد المنصة.
