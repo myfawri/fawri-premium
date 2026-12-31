@@ -40,11 +40,10 @@
                     </div>
                 </li>
                 <li class="top-link-search">
-                    <div class="dropdown-toggle top-links-icon top-links-search icon-magnifying-glass icon-search">
-                    </div>
-                    <div class="dropdown-list bottom-left popper-tooltip" style="display: none;">
+                    <button type="button" data-fw-dropdown="search" class="top-links-icon top-links-search icon-magnifying-glass icon-search" aria-label="{{ lang == 'ar' ? 'البحث' : 'Search' }}" aria-expanded="false" aria-controls="fw-search-panel"></button>
+                    <div class="dropdown-list bottom-left popper-tooltip" id="fw-search-panel" style="display: none;">
                         <div class="ui search">
-                            <input type="text" placeholder="Search products here" value="" class="prompt search-box"
+                            <input type="search" placeholder="{{ lang == 'ar' ? 'ابحث عن منتج' : 'Search products' }}" aria-label="{{ lang == 'ar' ? 'ابحث عن منتج' : 'Search products' }}" value="" class="prompt search-box"
                                 autocomplete="off">
                             <i class="notch-loader gray search-loader" style="display: none;"></i>
                             <div class="results"></div>
@@ -78,16 +77,16 @@
                     <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 4.5H16M2 9H16M2 13.5H16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
                 </button>
                 <div class="top-link-account">
-                    <div 
+                    <button type="button" class="fw-account-trigger" aria-label="{{ lang == 'ar' ? 'حسابي' : 'My account' }}"
                     {% if authUser %}
-                        class="dropdown-toggle"
+                        aria-expanded="false" aria-controls="fw-account-panel" data-fw-dropdown="account"
                     {% else %}
                         data-toggle="modal" data-target="#customerLoginModal"
                     {% endif %}>
-                        <span class="top-links-icon top-links-account"><i class="icon-user"></i></span>
-                    </div>
+                        <span class="top-links-icon top-links-account"><i class="icon-user" aria-hidden="true"></i></span>
+                    </button>
                     {% if authUser %}
-                        <ul class="dropdown-list bottom-right customer-dropdown dropdown-links">
+                        <ul class="dropdown-list bottom-right customer-dropdown dropdown-links" id="fw-account-panel">
                             <li class="no-link">
                                 {{ authUser.first_name }}
                             </li>
