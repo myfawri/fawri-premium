@@ -25,7 +25,7 @@
 
     
         <div class="product-bottom-row">
-            {{ product.html_price | raw }}
+            <div class="fw-card-price">{{ product.html_price | raw }}</div>
     
             <span class="cart-wish-wrap">
                 {% include 'products/wishlist.twig' %}
